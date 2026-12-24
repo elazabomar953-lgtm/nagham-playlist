@@ -1,0 +1,20 @@
+{
+  "name": "نَغم — مشغل وقائمة أغاني",
+  "short_name": "نَغم",
+  "description": "ارفع أغانيك وشغّلها تلقائياً ورا بعضها مع الترتيب اليدوي والحفظ التلقائي بدون إنترنت.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f1110",
+  "theme_color": "#0f1110",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
